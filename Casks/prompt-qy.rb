@@ -1,6 +1,6 @@
 cask "prompt-qy" do
-  version "0.1.39"
-  sha256 "38371382268d7ac1f84f3202c4b6f49892c3a743a20276c6dc84f015ff6cc033"
+  version "0.1.40"
+  sha256 "7e3ed4832a15c73b2eceda649e2009e04e3e8bed949169f14d3d18d4c57df1fd"
 
   url "https://github.com/DoAutumn/prompt-qy/releases/download/v#{version}/PromptQy.app.zip"
   name "PromptQy"
