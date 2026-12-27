@@ -1,6 +1,6 @@
 cask "claude-session" do
-  version "26.07.1"
-  sha256 "ba7438934b4465003af82c1d333315d537e4636e3a8cb22980014f4b8fa95aa8"
+  version "26.12.1"
+  sha256 "4e36aa2d92f07f748d5cbd597768d53785557714b70b6b520bdbd6ecc40d0592"
 
   url "https://github.com/DoAutumn/session/releases/download/v#{version}/Session.app.zip"
   name "Session"
